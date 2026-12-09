@@ -1,6 +1,6 @@
 # Requisits funcionals de Conduit https://realworld.app.is/
 Autor/a: Juan Rincón 
-Parella: Diego Quintanilla
+Parella: Diego Quintanilla, Kilian García
 Data: 09/12/2026
 
 ## 1. Perfils d'usuari
@@ -10,8 +10,11 @@ Al entrar com a visitant podem veure dos pestanyes a la dreta: "Your Feed" i "Gl
 ### Entrant com a usuari registrat
 Com usuari registrat ja podem seguir usuaris i utilitzar la funció de "m'agrada", també podem accedir al feed personal tot i que està buit. El més important és el desbloqueig de la funció de _New Article_ que anteriorment no podiem veure. També, amb la creació del comptem propi, podem veure el nostre perfil. Al nostre perfil podem 
 
+![]
+
 
 ## 2. Històries d'usuari
 ## 3. Criteris d'acceptació
 ## 4. Prioritats
 ## 5. Contrast amb l'especificació oficial
+-
